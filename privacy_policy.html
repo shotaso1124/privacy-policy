@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - iOSアプリ開発ガイド NEXT AI LAB</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background-color: #ffffff;
+      color: #1a1a2e;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    header {
+      background-color: #1e40af;
+      color: #ffffff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 0.875rem;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .last-updated {
+      font-size: 0.85rem;
+      color: #6b7280;
+      text-align: right;
+      margin-bottom: 40px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1e40af;
+      border-left: 4px solid #3b82f6;
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+      color: #374151;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .highlight-box {
+      background-color: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+      font-size: 0.92rem;
+      color: #1e40af;
+    }
+
+    .contact-box {
+      background-color: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .contact-box p {
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .contact-box a {
+      color: #1e40af;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #f3f4f6;
+      text-align: center;
+      padding: 24px;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.2rem;
+      }
+
+      main {
+        padding: 28px 16px 60px;
+      }
+
+      h2 {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>プライバシーポリシー</h1>
+    <p>iOSアプリ開発ガイド - NEXT AI LAB</p>
+  </header>
+
+  <main>
+
+    <p class="last-updated">最終更新日：2026年5月30日</p>
+
+    <!-- 1. はじめに -->
+    <section>
+      <h2>1. はじめに</h2>
+      <p>
+        本プライバシーポリシーは、NEXT AI LAB（ひにち）が提供するiOSアプリ「iOSアプリ開発ガイド - NEXT AI LAB」（以下「本アプリ」）における、ユーザーの情報の取り扱いについて説明するものです。
+      </p>
+      <p>
+        本アプリをご利用いただくことで、本ポリシーに記載された内容に同意したものとみなします。ご不明な点がある場合は、下記のお問い合わせ先までお気軽にご連絡ください。
+      </p>
+    </section>
+
+    <!-- 2. 収集する情報 -->
+    <section>
+      <h2>2. 収集する情報</h2>
+      <p>本アプリでは、以下の情報を扱います。</p>
+
+      <p><strong>（1）AIチャット機能で入力したテキスト（外部送信あり）</strong></p>
+      <p>
+        AIチャット機能をご利用の際に入力したテキストは、AI回答を生成するために外部サーバーへ送信されます。
+      </p>
+      <div class="highlight-box">
+        <p>送信先：Cloudflare Workers（プロキシサーバー）→ Anthropic（Claude API）</p>
+      </div>
+      <p>
+        これらの外部サービスは、それぞれ独自のプライバシーポリシーに基づいてデータを管理しています。詳細は各社のポリシーをご確認ください。
+      </p>
+
+      <p><strong>（2）進捗データ・チャット履歴（端末内のみ）</strong></p>
+      <p>
+        チェックリストの進捗状況およびチャット履歴は、お使いの端末内（UserDefaults）にのみ保存されます。これらのデータが外部へ送信されることはありません。
+      </p>
+    </section>
+
+    <!-- 3. 情報の利用目的 -->
+    <section>
+      <h2>3. 情報の利用目的</h2>
+      <p>収集した情報は、以下の目的にのみ使用します。</p>
+      <ul>
+        <li>AIチャット機能における回答の生成</li>
+        <li>アプリ内の学習進捗の記録・表示</li>
+        <li>チャット履歴の保持・表示</li>
+      </ul>
+      <p>上記以外の目的で情報を使用することはありません。</p>
+    </section>
+
+    <!-- 4. 第三者への提供 -->
+    <section>
+      <h2>4. 第三者への提供</h2>
+      <p>
+        本アプリでは、AIチャット機能の提供のために、入力されたテキストを以下の第三者サービスへ送信します。
+      </p>
+      <ul>
+        <li>
+          <strong>Cloudflare Workers</strong>（Cloudflare, Inc.）<br>
+          プロキシサーバーとして使用。APIキーを保護するための中継処理を行います。
+        </li>
+        <li>
+          <strong>Anthropic Claude API</strong>（Anthropic, PBC）<br>
+          AI回答の生成に使用します。
+        </li>
+      </ul>
+      <p>
+        上記以外の第三者に、ユーザーの情報を販売・共有・提供することはありません。
+      </p>
+    </section>
+
+    <!-- 5. 情報の保管 -->
+    <section>
+      <h2>5. 情報の保管</h2>
+      <p>
+        チェックリストの進捗データおよびチャット履歴は、お使いのiOS端末内にのみ保存されます（UserDefaults）。開発者のサーバーにこれらのデータが保存・記録されることはありません。
+      </p>
+      <p>
+        AIチャットで送信したテキストは、回答生成のために外部へ送信されますが、本アプリの開発者がそのデータを保存・管理することはありません。
+      </p>
+    </section>
+
+    <!-- 6. ユーザーの権利 -->
+    <section>
+      <h2>6. ユーザーの権利・データの削除</h2>
+      <p>
+        ユーザーは、いつでも端末内に保存されたデータ（進捗・チャット履歴）を削除することができます。
+      </p>
+      <ul>
+        <li>
+          <strong>アプリを削除する</strong>：本アプリをiOS端末からアンインストールすると、端末内に保存されたすべてのデータが消去されます。
+        </li>
+        <li>
+          <strong>Anthropicへのデータ削除リクエスト</strong>：AIチャット機能を通じて送信したデータについては、Anthropicのプライバシーポリシーに基づいて対応されます。詳細はAnthropicの公式サイトをご確認ください。
+        </li>
+      </ul>
+    </section>
+
+    <!-- 7. お問い合わせ -->
+    <section>
+      <h2>7. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問・ご不明点は、下記までお気軽にご連絡ください。</p>
+      <div class="contact-box">
+        <p><strong>開発者</strong>：NEXT AI LAB（ひにち）</p>
+        <p><strong>メール</strong>：<a href="mailto:shotso1124@gmail.com">shotso1124@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NEXT AI LAB（ひにち）. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
